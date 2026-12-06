@@ -44,7 +44,7 @@ Dr. D. B. Ramesh serves as Chief Librarian at Siksha 'O' Anusandhan (SOA) Univer
 ## Acknowledgement
 Dr. Ramesh expresses his sincere gratitude to the Hon’ble President, Prof. P. K. Nanda, and Prof. Manas for providing him the opportunity to continue serving the academic community at SOA University after his superannuation.
 
-## Recommended Wix pages
+## Recommended 
 1. Home
 2. About Dr. Ramesh
 3. Career Journey
@@ -64,7 +64,7 @@ Dr. Ramesh expresses his sincere gratitude to the Hon’ble President, Prof. P. 
 - Permission/approval for public use of photographs, award images and personal details.
 - Add verified publication titles, DOI/URLs and downloadable CV only if approved.
 
-## Wix upload guide
+## upload guide
 1. Open your Wix account and create a new site.
 2. Choose a clean academic/portfolio template; use deep navy, white and restrained gold.
 3. In Wix Editor, open Media → Upload Media and upload the images from the `assets` folder. You can upload multiple images together.
@@ -77,4 +77,4 @@ Dr. Ramesh expresses his sincere gratitude to the Hon’ble President, Prof. P. 
 10. Connect a domain if desired, then publish.
 
 ## Included preview
-`index.html` is a responsive preview of the proposed design. It is not a native Wix site export: Wix does not turn an arbitrary ZIP of HTML/CSS into editable Wix pages. Use the images and page copy in Wix Editor to build the native Wix site, or use the preview as a design reference.
+`index.html` is a responsive preview of the proposed design. 
