@@ -1,0 +1,18 @@
+[build]
+  publish = "."
+
+# Keep the internal content notes out of search results
+[[headers]]
+  for = "/readme.txt"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/wix-website-content-and-upload-guide.md"
+  [headers.values]
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
